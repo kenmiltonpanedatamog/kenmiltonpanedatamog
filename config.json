@@ -1,0 +1,22 @@
+{
+  "github_username": "kenmiltonpanedatamog",
+  "prompt_user": "ken",
+  "prompt_host": "github",
+  "window_title": "ken@github: ~",
+  "status_tag": "cachyos · linux",
+  "birth_datetime": "2006-11-17T00:00:00+08:00",
+  "timezone": "Asia/Manila",
+  "profile": {
+    "os": "CachyOS",
+    "role": "Computer Science Student",
+    "host": "Saint Louis University",
+    "location": "Philippines (UTC+8)"
+  },
+  "contact": {
+    "email": "kmpt.personal@gmail.com",
+    "instagram": "superuserken",
+    "discord": "superuserken"
+  },
+  "exclude_languages": ["HTML", "CSS"],
+  "max_languages": 5
+}
