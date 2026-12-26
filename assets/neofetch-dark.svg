@@ -264,12 +264,12 @@
     <text x="362.0" y="145.0" class="info-line boot" style="animation-delay: 0.18s" fill="#585b70">──────────────────────────────────────────────────</text>
     <text x="362.0" y="170.0" class="info-line boot" style="animation-delay: 0.23s" xml:space="preserve"><tspan fill="#cba6f7" font-weight="700">Role      </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Computer Science Student</tspan></text>
     <text x="362.0" y="193.5" class="info-line boot" style="animation-delay: 0.27s" xml:space="preserve"><tspan fill="#89b4fa" font-weight="700">Host      </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Saint Louis University</tspan></text>
-    <text x="362.0" y="217.0" class="info-line boot" style="animation-delay: 0.32s" xml:space="preserve"><tspan fill="#f9e2af" font-weight="700">Languages </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">TypeScript, Python, C++, JavaScript, PowerShell</tspan></text>
-    <text x="362.0" y="240.5" class="info-line boot" style="animation-delay: 0.36s" xml:space="preserve"><tspan fill="#f5c2e7" font-weight="700">GitHub    </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#bac2de">4 repos · 0 stars · 60 commits</tspan></text>
-    <text x="362.0" y="264.0" class="info-line boot" style="animation-delay: 0.41s" xml:space="preserve"><tspan fill="#fab387" font-weight="700">Streak    </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">5 days · best 5 days</tspan></text>
+    <text x="362.0" y="217.0" class="info-line boot" style="animation-delay: 0.32s" xml:space="preserve"><tspan fill="#f9e2af" font-weight="700">Languages </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Python, TypeScript, C++, JavaScript, Shell</tspan></text>
+    <text x="362.0" y="240.5" class="info-line boot" style="animation-delay: 0.36s" xml:space="preserve"><tspan fill="#f5c2e7" font-weight="700">GitHub    </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#bac2de">4 repos · 0 stars · 51 commits</tspan></text>
+    <text x="362.0" y="264.0" class="info-line boot" style="animation-delay: 0.41s" xml:space="preserve"><tspan fill="#fab387" font-weight="700">Streak    </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">6 days · best 6 days</tspan></text>
     <text x="362.0" y="287.5" class="info-line boot" style="animation-delay: 0.45s" xml:space="preserve"><tspan fill="#74c7ec" font-weight="700">OS        </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">CachyOS</tspan></text>
     <text x="362.0" y="311.0" class="info-line boot" style="animation-delay: 0.50s" xml:space="preserve"><tspan fill="#94e2d5" font-weight="700">Location  </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">Philippines (UTC+8)</tspan></text>
-    <text x="362.0" y="334.5" class="info-line boot" style="animation-delay: 0.54s" xml:space="preserve"><tspan fill="#a6e3a1" font-weight="700">Uptime    </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">20 years, 1 month, 9 days</tspan></text>
+    <text x="362.0" y="334.5" class="info-line boot" style="animation-delay: 0.54s" xml:space="preserve"><tspan fill="#a6e3a1" font-weight="700">Uptime    </tspan><tspan fill="#6c7086">: </tspan><tspan fill="#cdd6f4">20 years, 1 month, 10 days</tspan></text>
     <g class="boot" style="animation-delay: 0.59s">
       <rect x="362.0" y="376.0" width="28" height="13" rx="2.5" fill="#45475a"/>
       <rect x="394.0" y="376.0" width="28" height="13" rx="2.5" fill="#f38ba8"/>
@@ -293,6 +293,6 @@
   <!-- Bottom Interactive Shell Prompt + Blinking Cursor -->
   <g class="boot" style="animation-delay: 0.65s">
     <text x="28" y="466" class="cmd-text" xml:space="preserve"><tspan fill="#cba6f7" font-weight="700">ken</tspan><tspan fill="#7f849c">@</tspan><tspan fill="#89b4fa" font-weight="700">github</tspan><tspan fill="#6c7086">:</tspan><tspan fill="#94e2d5" font-weight="700">~</tspan><tspan fill="#a6e3a1" font-weight="700"> $ </tspan><tspan fill="#cba6f7" class="cursor">█</tspan></text>
-    <text x="894" y="466" text-anchor="end" class="bar-text" fill="#6c7086">synced 2026-12-26 · PHT</text>
+    <text x="894" y="466" text-anchor="end" class="bar-text" fill="#6c7086">synced 2026-12-27 · PHT</text>
   </g>
 </svg>
