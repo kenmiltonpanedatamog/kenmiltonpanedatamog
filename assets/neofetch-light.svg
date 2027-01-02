@@ -252,10 +252,10 @@
     <text x="362.0" y="182.0" class="info-line boot" style="animation-delay: 0.23s" xml:space="preserve"><tspan fill="#7852ee" font-weight="700">Role      </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Computer Science Student</tspan></text>
     <text x="362.0" y="205.5" class="info-line boot" style="animation-delay: 0.27s" xml:space="preserve"><tspan fill="#086ddd" font-weight="700">Host      </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Saint Louis University</tspan></text>
     <text x="362.0" y="229.0" class="info-line boot" style="animation-delay: 0.32s" xml:space="preserve"><tspan fill="#c99600" font-weight="700">Languages </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Python, TypeScript, JavaScript, C++, Shell</tspan></text>
-    <text x="362.0" y="252.5" class="info-line boot" style="animation-delay: 0.36s" xml:space="preserve"><tspan fill="#d53984" font-weight="700">GitHub    </tspan><tspan fill="#999999">: </tspan><tspan fill="#444444">6 repos · 0 stars · 85 commits</tspan></text>
+    <text x="362.0" y="252.5" class="info-line boot" style="animation-delay: 0.36s" xml:space="preserve"><tspan fill="#d53984" font-weight="700">GitHub    </tspan><tspan fill="#999999">: </tspan><tspan fill="#444444">5 repos · 0 stars · 111 commits</tspan></text>
     <text x="362.0" y="276.0" class="info-line boot" style="animation-delay: 0.41s" xml:space="preserve"><tspan fill="#ec7500" font-weight="700">Streak    </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">13 days · best 13 days</tspan></text>
     <text x="362.0" y="299.5" class="info-line boot" style="animation-delay: 0.45s" xml:space="preserve"><tspan fill="#00bfbc" font-weight="700">Location  </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Philippines (UTC+8)</tspan></text>
-    <text x="362.0" y="323.0" class="info-line boot" style="animation-delay: 0.50s" xml:space="preserve"><tspan fill="#08b94e" font-weight="700">Uptime    </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">20 years, 1 month, 16 days</tspan></text>
+    <text x="362.0" y="323.0" class="info-line boot" style="animation-delay: 0.50s" xml:space="preserve"><tspan fill="#08b94e" font-weight="700">Uptime    </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">20 years, 1 month, 17 days</tspan></text>
     <g class="boot" style="animation-delay: 0.54s">
       <rect x="362.0" y="364.5" width="28" height="13" rx="2.5" fill="#d4d4d4"/>
       <rect x="394.0" y="364.5" width="28" height="13" rx="2.5" fill="#e93147"/>
@@ -279,6 +279,6 @@
   <!-- Bottom Interactive Shell Prompt + Blinking Cursor -->
   <g class="boot" style="animation-delay: 0.60s">
     <text x="28" y="466" class="cmd-text" xml:space="preserve"><tspan fill="#7852ee" font-weight="700">ken</tspan><tspan fill="#7a7a7a">@</tspan><tspan fill="#086ddd" font-weight="700">github</tspan><tspan fill="#999999">:</tspan><tspan fill="#00bfbc" font-weight="700">~</tspan><tspan fill="#08b94e" font-weight="700"> $ </tspan><tspan fill="#7852ee" class="cursor">█</tspan></text>
-    <text x="894" y="466" text-anchor="end" class="bar-text" fill="#999999">synced 2027-01-02 · PHT</text>
+    <text x="894" y="466" text-anchor="end" class="bar-text" fill="#999999">synced 2027-01-03 · PHT</text>
   </g>
 </svg>
