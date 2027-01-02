@@ -137,162 +137,148 @@
   </style>
 
   <!-- Outer Riced Linux Terminal Window -->
-  <rect x="6" y="6" width="908" height="480" rx="14" fill="#eff1f5" stroke="#ccd0da" stroke-width="1.5"/>
+  <rect x="6" y="6" width="908" height="480" rx="14" fill="#ffffff" stroke="#e0e0e0" stroke-width="1.5"/>
 
   <!-- Minimal Tiling WM Top Bar -->
-  <path d="M 20 6 H 900 A 14 14 0 0 1 914 20 V 42 H 6 V 20 A 14 14 0 0 1 20 6 Z" fill="#e6e9ef"/>
-  <line x1="6" y1="42" x2="914" y2="42" stroke="#ccd0da" stroke-width="1"/>
-
-  <!-- Left Workspace Pills (Hyprland / Linux Ricing Style) -->
-  <rect x="22" y="15" width="26" height="18" rx="9" fill="#8839ef"/>
-  <text x="35" y="28" text-anchor="middle" class="bar-text" fill="#dce0e8">1</text>
-  <rect x="54" y="15" width="22" height="18" rx="9" fill="#ccd0da"/>
-  <text x="65" y="28" text-anchor="middle" class="bar-text" fill="#6c6f85">2</text>
-  <rect x="82" y="15" width="22" height="18" rx="9" fill="#ccd0da"/>
-  <text x="93" y="28" text-anchor="middle" class="bar-text" fill="#6c6f85">3</text>
+  <path d="M 20 6 H 900 A 14 14 0 0 1 914 20 V 42 H 6 V 20 A 14 14 0 0 1 20 6 Z" fill="#f6f6f6"/>
+  <line x1="6" y1="42" x2="914" y2="42" stroke="#e0e0e0" stroke-width="1"/>
 
   <!-- Centered Terminal Title -->
-  <text x="460.0" y="28.5" text-anchor="middle" class="bar-text" fill="#5c5f77">ken@github: ~</text>
-
-  <!-- Right System Pill -->
-  <rect x="750" y="15" width="148" height="18" rx="9" fill="#ccd0da"/>
-  <circle cx="763" cy="24" r="3.5" fill="#40a02b"/>
-  <text x="773" y="28" class="bar-text" fill="#5c5f77">cachyos · linux</text>
+  <text x="460.0" y="28.5" text-anchor="middle" class="bar-text" fill="#444444">ken@github: ~</text>
 
   <!-- Top Command Prompt -->
-  <text x="28" y="72" class="cmd-text" xml:space="preserve"><tspan fill="#8839ef" font-weight="700">ken</tspan><tspan fill="#8c8fa1">@</tspan><tspan fill="#1e66f5" font-weight="700">github</tspan><tspan fill="#9ca0b0">:</tspan><tspan fill="#179299" font-weight="700">~</tspan><tspan fill="#40a02b" font-weight="700"> $ </tspan><tspan fill="#4c4f69" class="boot" style="animation-delay: 0.04s">neofetch</tspan></text>
+  <text x="28" y="72" class="cmd-text" xml:space="preserve"><tspan fill="#7852ee" font-weight="700">ken</tspan><tspan fill="#7a7a7a">@</tspan><tspan fill="#086ddd" font-weight="700">github</tspan><tspan fill="#999999">:</tspan><tspan fill="#00bfbc" font-weight="700">~</tspan><tspan fill="#08b94e" font-weight="700"> $ </tspan><tspan fill="#222222" class="boot" style="animation-delay: 0.04s">neofetch</tspan></text>
 
   <!-- Animated Colorized ASCII Tux (Larry Ewing reference) -->
   <g id="tux">
     <g class="tux-breathe">
     <g class="tux-upper">
-      <text x="30.0" y="112.0" class="tux-line" xml:space="preserve">            <tspan fill="#232634">.</tspan><tspan fill="#414559">@@@@@@@@@@</tspan><tspan fill="#232634">.</tspan>            </text>
-      <text x="30.0" y="127.6" class="tux-line" xml:space="preserve">          <tspan fill="#232634">.</tspan><tspan fill="#414559">@@@@@@</tspan><tspan fill="#737994">@++</tspan><tspan fill="#414559">@@@@@</tspan><tspan fill="#232634">.</tspan>          </text>
-      <text x="30.0" y="143.2" class="tux-line" xml:space="preserve">         <tspan fill="#232634">@</tspan><tspan fill="#414559">@@@@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@@@+</tspan><tspan fill="#737994">+</tspan><tspan fill="#414559">@@@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="158.8" class="tux-line" xml:space="preserve">         <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan>           <tspan fill="#414559">@@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">         <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan>           <tspan fill="#414559">@@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="190.0" class="tux-line" xml:space="preserve">         <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan> <tspan fill="#df8e1d">,-==</tspan><tspan fill="#fe640b">..</tspan><tspan fill="#df8e1d">==-,</tspan> <tspan fill="#414559">@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="205.6" class="tux-line" xml:space="preserve">         <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan> <tspan fill="#fe640b">&lt;</tspan><tspan fill="#df8e1d">========</tspan><tspan fill="#fe640b">&gt;</tspan> <tspan fill="#414559">@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="221.2" class="tux-line" xml:space="preserve">          <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan> <tspan fill="#fe640b">&#x27;\</tspan><tspan fill="#df8e1d">====</tspan><tspan fill="#fe640b">/&#x27;</tspan> <tspan fill="#414559">@@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="236.8" class="tux-line" xml:space="preserve">         <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan><tspan fill="#8c8fa1">%</tspan><tspan fill="#bcc0cc">:@@@@@@@@:</tspan><tspan fill="#8c8fa1">%</tspan><tspan fill="#414559">@@@</tspan><tspan fill="#232634">@</tspan>         </text>
-      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">       <tspan fill="#232634">@@</tspan><tspan fill="#414559">@</tspan><tspan fill="#8c8fa1">%</tspan><tspan fill="#bcc0cc">:@@@@@@@@@@:</tspan><tspan fill="#8c8fa1">%</tspan><tspan fill="#414559">@@@</tspan><tspan fill="#232634">@</tspan>        </text>
-      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">      <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#414559">%@@</tspan><tspan fill="#232634">@</tspan>        </text>
-      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">     <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#414559">%@</tspan><tspan fill="#232634">@</tspan>        </text>
-      <text x="30.0" y="299.2" class="tux-line" xml:space="preserve">    <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#414559">%</tspan><tspan fill="#232634">@</tspan>        </text>
-      <text x="30.0" y="314.8" class="tux-line" xml:space="preserve">    <tspan fill="#232634">@</tspan><tspan fill="#414559">@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#414559">%</tspan><tspan fill="#232634">@</tspan>        </text>
-      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve">     <tspan fill="#414559">@</tspan><tspan fill="#737994">@</tspan><tspan fill="#414559">%@</tspan><tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:%</tspan>         </text>
-      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve">         <tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:%</tspan>          </text>
-      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve">          <tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:%</tspan>          </text>
-      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve">           <tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@@@</tspan><tspan fill="#8c8fa1">:%</tspan>           </text>
-      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve">            <tspan fill="#8c8fa1">:</tspan><tspan fill="#bcc0cc">@@@@@@@@@</tspan><tspan fill="#8c8fa1">:%</tspan>            </text>
-      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve">             <tspan fill="#8c8fa1">%:.....:%</tspan>              </text>
+      <text x="30.0" y="112.0" class="tux-line" xml:space="preserve">            <tspan fill="#222222">.</tspan><tspan fill="#444444">@@@@@@@@@@</tspan><tspan fill="#222222">.</tspan>            </text>
+      <text x="30.0" y="127.6" class="tux-line" xml:space="preserve">          <tspan fill="#222222">.</tspan><tspan fill="#444444">@@@@@@</tspan><tspan fill="#7a7a7a">@++</tspan><tspan fill="#444444">@@@@@</tspan><tspan fill="#222222">.</tspan>          </text>
+      <text x="30.0" y="143.2" class="tux-line" xml:space="preserve">         <tspan fill="#222222">@</tspan><tspan fill="#444444">@@@@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@@@+</tspan><tspan fill="#7a7a7a">+</tspan><tspan fill="#444444">@@@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="158.8" class="tux-line" xml:space="preserve">         <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan>           <tspan fill="#444444">@@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">         <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan>           <tspan fill="#444444">@@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="190.0" class="tux-line" xml:space="preserve">         <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan> <tspan fill="#c99600">,-==</tspan><tspan fill="#ec7500">..</tspan><tspan fill="#c99600">==-,</tspan> <tspan fill="#444444">@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="205.6" class="tux-line" xml:space="preserve">         <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan> <tspan fill="#ec7500">&lt;</tspan><tspan fill="#c99600">========</tspan><tspan fill="#ec7500">&gt;</tspan> <tspan fill="#444444">@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="221.2" class="tux-line" xml:space="preserve">          <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan> <tspan fill="#ec7500">&#x27;\</tspan><tspan fill="#c99600">====</tspan><tspan fill="#ec7500">/&#x27;</tspan> <tspan fill="#444444">@@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="236.8" class="tux-line" xml:space="preserve">         <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan><tspan fill="#999999">%</tspan><tspan fill="#cccccc">:@@@@@@@@:</tspan><tspan fill="#999999">%</tspan><tspan fill="#444444">@@@</tspan><tspan fill="#222222">@</tspan>         </text>
+      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">       <tspan fill="#222222">@@</tspan><tspan fill="#444444">@</tspan><tspan fill="#999999">%</tspan><tspan fill="#cccccc">:@@@@@@@@@@:</tspan><tspan fill="#999999">%</tspan><tspan fill="#444444">@@@</tspan><tspan fill="#222222">@</tspan>        </text>
+      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">      <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#444444">%@@</tspan><tspan fill="#222222">@</tspan>        </text>
+      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">     <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#444444">%@</tspan><tspan fill="#222222">@</tspan>        </text>
+      <text x="30.0" y="299.2" class="tux-line" xml:space="preserve">    <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@@@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#444444">%</tspan><tspan fill="#222222">@</tspan>        </text>
+      <text x="30.0" y="314.8" class="tux-line" xml:space="preserve">    <tspan fill="#222222">@</tspan><tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@@@@</tspan><tspan fill="#999999">:</tspan><tspan fill="#444444">%</tspan><tspan fill="#222222">@</tspan>        </text>
+      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve">     <tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">@</tspan><tspan fill="#444444">%@</tspan><tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@@@@</tspan><tspan fill="#999999">:%</tspan>         </text>
+      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve">         <tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@@@</tspan><tspan fill="#999999">:%</tspan>          </text>
+      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve">          <tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@@@</tspan><tspan fill="#999999">:%</tspan>          </text>
+      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve">           <tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@@@</tspan><tspan fill="#999999">:%</tspan>           </text>
+      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve">            <tspan fill="#999999">:</tspan><tspan fill="#cccccc">@@@@@@@@@</tspan><tspan fill="#999999">:%</tspan>            </text>
+      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve">             <tspan fill="#999999">%:.....:%</tspan>              </text>
     </g>
     <g class="tux-eyes-open">
-      <text x="30.0" y="158.8" class="tux-line" xml:space="preserve">            <tspan fill="#4c4f69">,--.</tspan> <tspan fill="#4c4f69">,--.</tspan>               </text>
-      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">            <tspan fill="#4c4f69">|</tspan> <tspan fill="#11111b">O</tspan><tspan fill="#4c4f69">|</tspan> <tspan fill="#4c4f69">|</tspan><tspan fill="#11111b">O</tspan> <tspan fill="#4c4f69">|</tspan>               </text>
+      <text x="30.0" y="158.8" class="tux-line" xml:space="preserve">            <tspan fill="#222222">,--.</tspan> <tspan fill="#222222">,--.</tspan>               </text>
+      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">            <tspan fill="#222222">|</tspan> <tspan fill="#7852ee">O</tspan><tspan fill="#222222">|</tspan> <tspan fill="#222222">|</tspan><tspan fill="#7852ee">O</tspan> <tspan fill="#222222">|</tspan>               </text>
     </g>
     <g class="tux-eyes-blink">
-      <text x="30.0" y="158.8" class="tux-line" xml:space="preserve">            <tspan fill="#414559">@@@@</tspan> <tspan fill="#414559">@@@@</tspan>               </text>
-      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">            <tspan fill="#4c4f69">`--&#x27;</tspan> <tspan fill="#4c4f69">`--&#x27;</tspan>               </text>
+      <text x="30.0" y="158.8" class="tux-line" xml:space="preserve">            <tspan fill="#444444">@@@@</tspan> <tspan fill="#444444">@@@@</tspan>               </text>
+      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">            <tspan fill="#222222">`--&#x27;</tspan> <tspan fill="#222222">`--&#x27;</tspan>               </text>
     </g>
     <g class="tux-flipper-rest">
-      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#232634">@</tspan>       </text>
-      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>      </text>
-      <text x="30.0" y="299.2" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@</tspan><tspan fill="#737994">%</tspan><tspan fill="#232634">@</tspan>     </text>
-      <text x="30.0" y="314.8" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>    </text>
-      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve">                           <tspan fill="#414559">@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>    </text>
-      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve">                          <tspan fill="#414559">@@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>    </text>
-      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve">                          <tspan fill="#414559">@@@@</tspan><tspan fill="#232634">@&#x27;</tspan>    </text>
+      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#222222">@</tspan>       </text>
+      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>      </text>
+      <text x="30.0" y="299.2" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#222222">@</tspan>     </text>
+      <text x="30.0" y="314.8" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>    </text>
+      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve">                           <tspan fill="#444444">@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>    </text>
+      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve">                          <tspan fill="#444444">@@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>    </text>
+      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve">                          <tspan fill="#444444">@@@@</tspan><tspan fill="#222222">@&#x27;</tspan>    </text>
     </g>
     <g class="tux-flipper-mid">
-      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">                               <tspan fill="#232634">.@</tspan>   </text>
-      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#232634">.</tspan><tspan fill="#414559">@@</tspan><tspan fill="#232634">@</tspan>    </text>
-      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>   </text>
-      <text x="30.0" y="299.2" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>  </text>
-      <text x="30.0" y="314.8" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@@</tspan><tspan fill="#232634">@&#x27;</tspan>   </text>
-      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve">                           <tspan fill="#414559">@@</tspan><tspan fill="#232634">@&#x27;</tspan>     </text>
+      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">                               <tspan fill="#222222">.@</tspan>   </text>
+      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#222222">.</tspan><tspan fill="#444444">@@</tspan><tspan fill="#222222">@</tspan>    </text>
+      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>   </text>
+      <text x="30.0" y="299.2" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>  </text>
+      <text x="30.0" y="314.8" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@@</tspan><tspan fill="#222222">@&#x27;</tspan>   </text>
+      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve">                           <tspan fill="#444444">@@</tspan><tspan fill="#222222">@&#x27;</tspan>     </text>
     </g>
     <g class="tux-flipper-a">
-      <text x="30.0" y="190.0" class="tux-line" xml:space="preserve">                                <tspan fill="#232634">.</tspan><tspan fill="#414559">@@</tspan><tspan fill="#232634">.</tspan></text>
-      <text x="30.0" y="205.6" class="tux-line" xml:space="preserve">                               <tspan fill="#232634">.</tspan><tspan fill="#414559">@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#232634">@</tspan></text>
-      <text x="30.0" y="221.2" class="tux-line" xml:space="preserve">                              <tspan fill="#232634">.</tspan><tspan fill="#414559">@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan></text>
-      <text x="30.0" y="236.8" class="tux-line" xml:space="preserve">                             <tspan fill="#414559">@@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan> </text>
-      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@@@</tspan><tspan fill="#232634">@&#x27;</tspan>  </text>
-      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@@</tspan><tspan fill="#232634">@&#x27;</tspan>   </text>
-      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@</tspan><tspan fill="#232634">@&#x27;</tspan>     </text>
+      <text x="30.0" y="190.0" class="tux-line" xml:space="preserve">                                <tspan fill="#222222">.</tspan><tspan fill="#444444">@@</tspan><tspan fill="#222222">.</tspan></text>
+      <text x="30.0" y="205.6" class="tux-line" xml:space="preserve">                               <tspan fill="#222222">.</tspan><tspan fill="#444444">@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#222222">@</tspan></text>
+      <text x="30.0" y="221.2" class="tux-line" xml:space="preserve">                              <tspan fill="#222222">.</tspan><tspan fill="#444444">@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan></text>
+      <text x="30.0" y="236.8" class="tux-line" xml:space="preserve">                             <tspan fill="#444444">@@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan> </text>
+      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@@@</tspan><tspan fill="#222222">@&#x27;</tspan>  </text>
+      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@@</tspan><tspan fill="#222222">@&#x27;</tspan>   </text>
+      <text x="30.0" y="283.6" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@</tspan><tspan fill="#222222">@&#x27;</tspan>     </text>
     </g>
     <g class="tux-flipper-b">
-      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">                             <tspan fill="#232634">.</tspan><tspan fill="#414559">@@</tspan><tspan fill="#232634">.</tspan>   </text>
-      <text x="30.0" y="190.0" class="tux-line" xml:space="preserve">                             <tspan fill="#414559">@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#232634">@</tspan>   </text>
-      <text x="30.0" y="205.6" class="tux-line" xml:space="preserve">                             <tspan fill="#414559">@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#414559">@</tspan><tspan fill="#232634">@</tspan>  </text>
-      <text x="30.0" y="221.2" class="tux-line" xml:space="preserve">                             <tspan fill="#414559">@@@</tspan><tspan fill="#737994">%</tspan><tspan fill="#232634">@</tspan>  </text>
-      <text x="30.0" y="236.8" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@@@</tspan><tspan fill="#232634">@&#x27;</tspan>  </text>
-      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@@@</tspan><tspan fill="#232634">@&#x27;</tspan>   </text>
-      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#414559">@</tspan><tspan fill="#232634">@&#x27;</tspan>     </text>
+      <text x="30.0" y="174.4" class="tux-line" xml:space="preserve">                             <tspan fill="#222222">.</tspan><tspan fill="#444444">@@</tspan><tspan fill="#222222">.</tspan>   </text>
+      <text x="30.0" y="190.0" class="tux-line" xml:space="preserve">                             <tspan fill="#444444">@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#222222">@</tspan>   </text>
+      <text x="30.0" y="205.6" class="tux-line" xml:space="preserve">                             <tspan fill="#444444">@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#444444">@</tspan><tspan fill="#222222">@</tspan>  </text>
+      <text x="30.0" y="221.2" class="tux-line" xml:space="preserve">                             <tspan fill="#444444">@@@</tspan><tspan fill="#7a7a7a">%</tspan><tspan fill="#222222">@</tspan>  </text>
+      <text x="30.0" y="236.8" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@@@</tspan><tspan fill="#222222">@&#x27;</tspan>  </text>
+      <text x="30.0" y="252.4" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@@@</tspan><tspan fill="#222222">@&#x27;</tspan>   </text>
+      <text x="30.0" y="268.0" class="tux-line" xml:space="preserve">                            <tspan fill="#444444">@</tspan><tspan fill="#222222">@&#x27;</tspan>     </text>
     </g>
     </g>
     <g class="tux-lower">
-      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve">                         <tspan fill="#fe640b">,</tspan><tspan fill="#df8e1d">####</tspan><tspan fill="#fe640b">.</tspan>     </text>
-      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve">                        <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">#######</tspan><tspan fill="#fe640b">.</tspan>   </text>
-      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve">                       <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">##########</tspan><tspan fill="#fe640b">.</tspan> </text>
-      <text x="30.0" y="424.0" class="tux-line" xml:space="preserve">             <tspan fill="#232634">.</tspan><tspan fill="#414559">%@@@@@%</tspan><tspan fill="#232634">.</tspan> <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">#########</tspan><tspan fill="#fe640b">#&#x27;</tspan> </text>
-      <text x="30.0" y="439.6" class="tux-line" xml:space="preserve">                        <tspan fill="#fe640b">&#x27;#######&#x27;</tspan>   </text>
+      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve">                         <tspan fill="#ec7500">,</tspan><tspan fill="#c99600">####</tspan><tspan fill="#ec7500">.</tspan>     </text>
+      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve">                        <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">#######</tspan><tspan fill="#ec7500">.</tspan>   </text>
+      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve">                       <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">##########</tspan><tspan fill="#ec7500">.</tspan> </text>
+      <text x="30.0" y="424.0" class="tux-line" xml:space="preserve">             <tspan fill="#222222">.</tspan><tspan fill="#444444">%@@@@@%</tspan><tspan fill="#222222">.</tspan> <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">#########</tspan><tspan fill="#ec7500">#&#x27;</tspan> </text>
+      <text x="30.0" y="439.6" class="tux-line" xml:space="preserve">                        <tspan fill="#ec7500">&#x27;#######&#x27;</tspan>   </text>
     </g>
     <g class="tux-foot-rest">
-      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve">   <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">###</tspan><tspan fill="#fe640b">.</tspan>                            </text>
-      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve">  <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">######</tspan><tspan fill="#fe640b">.</tspan>                          </text>
-      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve"> <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">########</tspan><tspan fill="#fe640b">.</tspan>                         </text>
-      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve"> <tspan fill="#fe640b">#</tspan><tspan fill="#df8e1d">#########</tspan><tspan fill="#fe640b">.</tspan>                        </text>
-      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve"> <tspan fill="#fe640b">#</tspan><tspan fill="#df8e1d">##########</tspan><tspan fill="#fe640b">.</tspan>                       </text>
-      <text x="30.0" y="424.0" class="tux-line" xml:space="preserve">  <tspan fill="#fe640b">&#x27;#</tspan><tspan fill="#df8e1d">########</tspan><tspan fill="#fe640b">#</tspan>                       </text>
-      <text x="30.0" y="439.6" class="tux-line" xml:space="preserve">    <tspan fill="#fe640b">&#x27;#######&#x27;</tspan>                       </text>
+      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve">   <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">###</tspan><tspan fill="#ec7500">.</tspan>                            </text>
+      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve">  <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">######</tspan><tspan fill="#ec7500">.</tspan>                          </text>
+      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve"> <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">########</tspan><tspan fill="#ec7500">.</tspan>                         </text>
+      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve"> <tspan fill="#ec7500">#</tspan><tspan fill="#c99600">#########</tspan><tspan fill="#ec7500">.</tspan>                        </text>
+      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve"> <tspan fill="#ec7500">#</tspan><tspan fill="#c99600">##########</tspan><tspan fill="#ec7500">.</tspan>                       </text>
+      <text x="30.0" y="424.0" class="tux-line" xml:space="preserve">  <tspan fill="#ec7500">&#x27;#</tspan><tspan fill="#c99600">########</tspan><tspan fill="#ec7500">#</tspan>                       </text>
+      <text x="30.0" y="439.6" class="tux-line" xml:space="preserve">    <tspan fill="#ec7500">&#x27;#######&#x27;</tspan>                       </text>
     </g>
     <g class="tux-foot-tap">
-      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve"> <tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">##</tspan><tspan fill="#fe640b">.</tspan>                               </text>
-      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve"><tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">#######</tspan><tspan fill="#fe640b">.</tspan>                           </text>
-      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve"><tspan fill="#fe640b">.</tspan><tspan fill="#df8e1d">########</tspan><tspan fill="#fe640b">.</tspan>                          </text>
-      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve"><tspan fill="#fe640b">#</tspan><tspan fill="#df8e1d">#########</tspan><tspan fill="#fe640b">.</tspan>                         </text>
-      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve"> <tspan fill="#fe640b">&#x27;#</tspan><tspan fill="#df8e1d">########</tspan><tspan fill="#fe640b">#</tspan>                        </text>
-      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve">   <tspan fill="#fe640b">&#x27;#</tspan><tspan fill="#df8e1d">#######</tspan><tspan fill="#fe640b">.</tspan>                       </text>
-      <text x="30.0" y="424.0" class="tux-line" xml:space="preserve">     <tspan fill="#fe640b">&#x27;######&#x27;</tspan>                       </text>
+      <text x="30.0" y="330.4" class="tux-line" xml:space="preserve"> <tspan fill="#ec7500">.</tspan><tspan fill="#c99600">##</tspan><tspan fill="#ec7500">.</tspan>                               </text>
+      <text x="30.0" y="346.0" class="tux-line" xml:space="preserve"><tspan fill="#ec7500">.</tspan><tspan fill="#c99600">#######</tspan><tspan fill="#ec7500">.</tspan>                           </text>
+      <text x="30.0" y="361.6" class="tux-line" xml:space="preserve"><tspan fill="#ec7500">.</tspan><tspan fill="#c99600">########</tspan><tspan fill="#ec7500">.</tspan>                          </text>
+      <text x="30.0" y="377.2" class="tux-line" xml:space="preserve"><tspan fill="#ec7500">#</tspan><tspan fill="#c99600">#########</tspan><tspan fill="#ec7500">.</tspan>                         </text>
+      <text x="30.0" y="392.8" class="tux-line" xml:space="preserve"> <tspan fill="#ec7500">&#x27;#</tspan><tspan fill="#c99600">########</tspan><tspan fill="#ec7500">#</tspan>                        </text>
+      <text x="30.0" y="408.4" class="tux-line" xml:space="preserve">   <tspan fill="#ec7500">&#x27;#</tspan><tspan fill="#c99600">#######</tspan><tspan fill="#ec7500">.</tspan>                       </text>
+      <text x="30.0" y="424.0" class="tux-line" xml:space="preserve">     <tspan fill="#ec7500">&#x27;######&#x27;</tspan>                       </text>
     </g>
   </g>
 
   <!-- Neofetch Info Column -->
   <g id="neofetch-info">
-    <text x="362.0" y="128.0" class="info-header boot" style="animation-delay: 0.14s" xml:space="preserve"><tspan fill="#8839ef">ken</tspan><tspan fill="#8c8fa1">@</tspan><tspan fill="#1e66f5">github</tspan></text>
-    <text x="362.0" y="145.0" class="info-line boot" style="animation-delay: 0.18s" fill="#acb0be">──────────────────────────────────────────────────</text>
-    <text x="362.0" y="170.0" class="info-line boot" style="animation-delay: 0.23s" xml:space="preserve"><tspan fill="#8839ef" font-weight="700">Role      </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">Computer Science Student</tspan></text>
-    <text x="362.0" y="193.5" class="info-line boot" style="animation-delay: 0.27s" xml:space="preserve"><tspan fill="#1e66f5" font-weight="700">Host      </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">Saint Louis University</tspan></text>
-    <text x="362.0" y="217.0" class="info-line boot" style="animation-delay: 0.32s" xml:space="preserve"><tspan fill="#df8e1d" font-weight="700">Languages </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">Python, TypeScript, JavaScript, C++, Shell</tspan></text>
-    <text x="362.0" y="240.5" class="info-line boot" style="animation-delay: 0.36s" xml:space="preserve"><tspan fill="#ea76cb" font-weight="700">GitHub    </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#5c5f77">4 repos · 0 stars · 100 commits</tspan></text>
-    <text x="362.0" y="264.0" class="info-line boot" style="animation-delay: 0.41s" xml:space="preserve"><tspan fill="#fe640b" font-weight="700">Streak    </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">12 days · best 12 days</tspan></text>
-    <text x="362.0" y="287.5" class="info-line boot" style="animation-delay: 0.45s" xml:space="preserve"><tspan fill="#209fb5" font-weight="700">OS        </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">CachyOS</tspan></text>
-    <text x="362.0" y="311.0" class="info-line boot" style="animation-delay: 0.50s" xml:space="preserve"><tspan fill="#179299" font-weight="700">Location  </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">Philippines (UTC+8)</tspan></text>
-    <text x="362.0" y="334.5" class="info-line boot" style="animation-delay: 0.54s" xml:space="preserve"><tspan fill="#40a02b" font-weight="700">Uptime    </tspan><tspan fill="#9ca0b0">: </tspan><tspan fill="#4c4f69">20 years, 1 month, 16 days</tspan></text>
-    <g class="boot" style="animation-delay: 0.59s">
-      <rect x="362.0" y="376.0" width="28" height="13" rx="2.5" fill="#bcc0cc"/>
-      <rect x="394.0" y="376.0" width="28" height="13" rx="2.5" fill="#d20f39"/>
-      <rect x="426.0" y="376.0" width="28" height="13" rx="2.5" fill="#40a02b"/>
-      <rect x="458.0" y="376.0" width="28" height="13" rx="2.5" fill="#df8e1d"/>
-      <rect x="490.0" y="376.0" width="28" height="13" rx="2.5" fill="#1e66f5"/>
-      <rect x="522.0" y="376.0" width="28" height="13" rx="2.5" fill="#ea76cb"/>
-      <rect x="554.0" y="376.0" width="28" height="13" rx="2.5" fill="#179299"/>
-      <rect x="586.0" y="376.0" width="28" height="13" rx="2.5" fill="#5c5f77"/>
-      <rect x="362.0" y="393.0" width="28" height="13" rx="2.5" fill="#acb0be"/>
-      <rect x="394.0" y="393.0" width="28" height="13" rx="2.5" fill="#e64553"/>
-      <rect x="426.0" y="393.0" width="28" height="13" rx="2.5" fill="#40a02b"/>
-      <rect x="458.0" y="393.0" width="28" height="13" rx="2.5" fill="#fe640b"/>
-      <rect x="490.0" y="393.0" width="28" height="13" rx="2.5" fill="#209fb5"/>
-      <rect x="522.0" y="393.0" width="28" height="13" rx="2.5" fill="#8839ef"/>
-      <rect x="554.0" y="393.0" width="28" height="13" rx="2.5" fill="#04a5e5"/>
-      <rect x="586.0" y="393.0" width="28" height="13" rx="2.5" fill="#4c4f69"/>
+    <text x="362.0" y="140.0" class="info-header boot" style="animation-delay: 0.14s" xml:space="preserve"><tspan fill="#7852ee">ken</tspan><tspan fill="#7a7a7a">@</tspan><tspan fill="#086ddd">github</tspan></text>
+    <text x="362.0" y="157.0" class="info-line boot" style="animation-delay: 0.18s" fill="#bdbdbd">──────────────────────────────────────────────────</text>
+    <text x="362.0" y="182.0" class="info-line boot" style="animation-delay: 0.23s" xml:space="preserve"><tspan fill="#7852ee" font-weight="700">Role      </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Computer Science Student</tspan></text>
+    <text x="362.0" y="205.5" class="info-line boot" style="animation-delay: 0.27s" xml:space="preserve"><tspan fill="#086ddd" font-weight="700">Host      </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Saint Louis University</tspan></text>
+    <text x="362.0" y="229.0" class="info-line boot" style="animation-delay: 0.32s" xml:space="preserve"><tspan fill="#c99600" font-weight="700">Languages </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Python, TypeScript, JavaScript, C++, Shell</tspan></text>
+    <text x="362.0" y="252.5" class="info-line boot" style="animation-delay: 0.36s" xml:space="preserve"><tspan fill="#d53984" font-weight="700">GitHub    </tspan><tspan fill="#999999">: </tspan><tspan fill="#444444">6 repos · 0 stars · 85 commits</tspan></text>
+    <text x="362.0" y="276.0" class="info-line boot" style="animation-delay: 0.41s" xml:space="preserve"><tspan fill="#ec7500" font-weight="700">Streak    </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">13 days · best 13 days</tspan></text>
+    <text x="362.0" y="299.5" class="info-line boot" style="animation-delay: 0.45s" xml:space="preserve"><tspan fill="#00bfbc" font-weight="700">Location  </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">Philippines (UTC+8)</tspan></text>
+    <text x="362.0" y="323.0" class="info-line boot" style="animation-delay: 0.50s" xml:space="preserve"><tspan fill="#08b94e" font-weight="700">Uptime    </tspan><tspan fill="#999999">: </tspan><tspan fill="#222222">20 years, 1 month, 16 days</tspan></text>
+    <g class="boot" style="animation-delay: 0.54s">
+      <rect x="362.0" y="364.5" width="28" height="13" rx="2.5" fill="#d4d4d4"/>
+      <rect x="394.0" y="364.5" width="28" height="13" rx="2.5" fill="#e93147"/>
+      <rect x="426.0" y="364.5" width="28" height="13" rx="2.5" fill="#08b94e"/>
+      <rect x="458.0" y="364.5" width="28" height="13" rx="2.5" fill="#c99600"/>
+      <rect x="490.0" y="364.5" width="28" height="13" rx="2.5" fill="#086ddd"/>
+      <rect x="522.0" y="364.5" width="28" height="13" rx="2.5" fill="#d53984"/>
+      <rect x="554.0" y="364.5" width="28" height="13" rx="2.5" fill="#00bfbc"/>
+      <rect x="586.0" y="364.5" width="28" height="13" rx="2.5" fill="#444444"/>
+      <rect x="362.0" y="381.5" width="28" height="13" rx="2.5" fill="#bdbdbd"/>
+      <rect x="394.0" y="381.5" width="28" height="13" rx="2.5" fill="#d6334c"/>
+      <rect x="426.0" y="381.5" width="28" height="13" rx="2.5" fill="#08b94e"/>
+      <rect x="458.0" y="381.5" width="28" height="13" rx="2.5" fill="#ec7500"/>
+      <rect x="490.0" y="381.5" width="28" height="13" rx="2.5" fill="#0088cc"/>
+      <rect x="522.0" y="381.5" width="28" height="13" rx="2.5" fill="#7852ee"/>
+      <rect x="554.0" y="381.5" width="28" height="13" rx="2.5" fill="#00a6d6"/>
+      <rect x="586.0" y="381.5" width="28" height="13" rx="2.5" fill="#222222"/>
     </g>
   </g>
 
   <!-- Bottom Interactive Shell Prompt + Blinking Cursor -->
-  <g class="boot" style="animation-delay: 0.65s">
-    <text x="28" y="466" class="cmd-text" xml:space="preserve"><tspan fill="#8839ef" font-weight="700">ken</tspan><tspan fill="#8c8fa1">@</tspan><tspan fill="#1e66f5" font-weight="700">github</tspan><tspan fill="#9ca0b0">:</tspan><tspan fill="#179299" font-weight="700">~</tspan><tspan fill="#40a02b" font-weight="700"> $ </tspan><tspan fill="#8839ef" class="cursor">█</tspan></text>
-    <text x="894" y="466" text-anchor="end" class="bar-text" fill="#9ca0b0">synced 2027-01-02 · PHT</text>
+  <g class="boot" style="animation-delay: 0.60s">
+    <text x="28" y="466" class="cmd-text" xml:space="preserve"><tspan fill="#7852ee" font-weight="700">ken</tspan><tspan fill="#7a7a7a">@</tspan><tspan fill="#086ddd" font-weight="700">github</tspan><tspan fill="#999999">:</tspan><tspan fill="#00bfbc" font-weight="700">~</tspan><tspan fill="#08b94e" font-weight="700"> $ </tspan><tspan fill="#7852ee" class="cursor">█</tspan></text>
+    <text x="894" y="466" text-anchor="end" class="bar-text" fill="#999999">synced 2027-01-02 · PHT</text>
   </g>
 </svg>

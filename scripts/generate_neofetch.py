@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate dual-theme (Catppuccin Mocha & Latte) animated Neofetch SVGs.
+"""Generate dual-theme (Obsidian Dark & Light) animated Neofetch SVGs.
 
 Zero external dependencies — runs with Python 3.10+ stdlib only so GitHub
 Actions executes in a couple of seconds without pip installs.
@@ -29,80 +29,80 @@ import tux_art as tux  # noqa: E402
 
 THEMES: dict[str, dict[str, str]] = {
     "dark": {
-        "name": "Catppuccin Mocha",
-        "base": "#1e1e2e",
-        "mantle": "#181825",
-        "crust": "#11111b",
-        "surface0": "#313244",
-        "surface1": "#45475a",
-        "surface2": "#585b70",
-        "overlay0": "#6c7086",
-        "overlay1": "#7f849c",
-        "subtext0": "#a6adc8",
-        "subtext1": "#bac2de",
-        "text": "#cdd6f4",
-        "mauve": "#cba6f7",
-        "blue": "#89b4fa",
-        "sapphire": "#74c7ec",
-        "sky": "#89dceb",
-        "teal": "#94e2d5",
-        "green": "#a6e3a1",
-        "yellow": "#f9e2af",
-        "peach": "#fab387",
-        "maroon": "#eba0ac",
-        "red": "#f38ba8",
-        "pink": "#f5c2e7",
-        "flamingo": "#f2cdcd",
-        "border": "#313244",
-        "outer_glow": "#11111b",
-        # Tux ASCII palette (tuned for high contrast on dark terminal)
-        "tux_k": "#585b70",
-        "tux_f": "#7f849c",
-        "tux_h": "#a6adc8",
-        "tux_w": "#eff1f5",
-        "tux_s": "#bac2de",
+        "name": "Obsidian Dark",
+        "base": "#1e1e1e",
+        "mantle": "#262626",
+        "crust": "#161616",
+        "surface0": "#2e2e2e",
+        "surface1": "#363636",
+        "surface2": "#4a4a4a",
+        "overlay0": "#666666",
+        "overlay1": "#888888",
+        "subtext0": "#999999",
+        "subtext1": "#b3b3b3",
+        "text": "#dadada",
+        "mauve": "#a882ff",
+        "blue": "#5fa8ff",
+        "sapphire": "#70b5ff",
+        "sky": "#64d2ff",
+        "teal": "#53dfdd",
+        "green": "#44cf6e",
+        "yellow": "#e0de71",
+        "peach": "#e9973f",
+        "maroon": "#ff6b72",
+        "red": "#fb464c",
+        "pink": "#fa99cd",
+        "flamingo": "#ffb3d9",
+        "border": "#363636",
+        "outer_glow": "#161616",
+        # Tux ASCII palette (tuned for high contrast on Obsidian dark)
+        "tux_k": "#4a4a4a",
+        "tux_f": "#777777",
+        "tux_h": "#a6a6a6",
+        "tux_w": "#f0f0f0",
+        "tux_s": "#bdbdbd",
         "tux_e": "#ffffff",
-        "tux_p": "#89b4fa",
-        "tux_y": "#f9e2af",
-        "tux_o": "#fab387",
+        "tux_p": "#a882ff",
+        "tux_y": "#e0de71",
+        "tux_o": "#e9973f",
     },
     "light": {
-        "name": "Catppuccin Latte",
-        "base": "#eff1f5",
-        "mantle": "#e6e9ef",
-        "crust": "#dce0e8",
-        "surface0": "#ccd0da",
-        "surface1": "#bcc0cc",
-        "surface2": "#acb0be",
-        "overlay0": "#9ca0b0",
-        "overlay1": "#8c8fa1",
-        "subtext0": "#6c6f85",
-        "subtext1": "#5c5f77",
-        "text": "#4c4f69",
-        "mauve": "#8839ef",
-        "blue": "#1e66f5",
-        "sapphire": "#209fb5",
-        "sky": "#04a5e5",
-        "teal": "#179299",
-        "green": "#40a02b",
-        "yellow": "#df8e1d",
-        "peach": "#fe640b",
-        "maroon": "#e64553",
-        "red": "#d20f39",
-        "pink": "#ea76cb",
-        "flamingo": "#dd7878",
-        "border": "#ccd0da",
-        "outer_glow": "#dce0e8",
-        # Tux ASCII palette (tuned for crisp contrast on light terminal)
-        "tux_k": "#232634",
-        "tux_f": "#414559",
-        "tux_h": "#737994",
-        "tux_w": "#bcc0cc",
-        "tux_s": "#8c8fa1",
-        "tux_e": "#4c4f69",
-        "tux_p": "#11111b",
-        "tux_y": "#df8e1d",
-        "tux_o": "#fe640b",
+        "name": "Obsidian Light",
+        "base": "#ffffff",
+        "mantle": "#f6f6f6",
+        "crust": "#ebebeb",
+        "surface0": "#e0e0e0",
+        "surface1": "#d4d4d4",
+        "surface2": "#bdbdbd",
+        "overlay0": "#999999",
+        "overlay1": "#7a7a7a",
+        "subtext0": "#5c5c5c",
+        "subtext1": "#444444",
+        "text": "#222222",
+        "mauve": "#7852ee",
+        "blue": "#086ddd",
+        "sapphire": "#0088cc",
+        "sky": "#00a6d6",
+        "teal": "#00bfbc",
+        "green": "#08b94e",
+        "yellow": "#c99600",
+        "peach": "#ec7500",
+        "maroon": "#d6334c",
+        "red": "#e93147",
+        "pink": "#d53984",
+        "flamingo": "#e06c9f",
+        "border": "#e0e0e0",
+        "outer_glow": "#ebebeb",
+        # Tux ASCII palette (tuned for crisp contrast on Obsidian light)
+        "tux_k": "#222222",
+        "tux_f": "#444444",
+        "tux_h": "#7a7a7a",
+        "tux_w": "#cccccc",
+        "tux_s": "#999999",
+        "tux_e": "#222222",
+        "tux_p": "#7852ee",
+        "tux_y": "#c99600",
+        "tux_o": "#ec7500",
     },
 }
 
@@ -514,7 +514,6 @@ def render_svg(
     prompt_user = html.escape(config["prompt_user"])
     prompt_host = html.escape(config["prompt_host"])
     window_title = html.escape(config["window_title"])
-    status_tag = html.escape(config["status_tag"])
     profile = config["profile"]
 
     repos_n = int(stats["repos"])  # type: ignore[arg-type]
@@ -542,7 +541,7 @@ def render_svg(
 
     # Right column Neofetch specs (ordered most important first, zero blank gaps)
     info_x = 362.0
-    y = 128.0
+    y = 140.0
     step = 23.5
     delay = 0.14
     d_step = 0.045
@@ -575,7 +574,6 @@ def render_svg(
         ("Languages", langs_str, pal["yellow"], pal["text"]),
         ("GitHub", stats_str, pal["pink"], pal["subtext1"]),
         ("Streak", streak_str, pal["peach"], pal["text"]),
-        ("OS", profile["os"], pal["sapphire"], pal["text"]),
         ("Location", profile["location"], pal["teal"], pal["text"]),
         ("Uptime", uptime_str, pal["green"], pal["text"]),
     ]
@@ -782,21 +780,8 @@ def render_svg(
   <path d="M 20 6 H {width - 20} A 14 14 0 0 1 {width - 6} 20 V 42 H 6 V 20 A 14 14 0 0 1 20 6 Z" fill="{pal['mantle']}"/>
   <line x1="6" y1="42" x2="{width - 6}" y2="42" stroke="{pal['border']}" stroke-width="1"/>
 
-  <!-- Left Workspace Pills (Hyprland / Linux Ricing Style) -->
-  <rect x="22" y="15" width="26" height="18" rx="9" fill="{pal['mauve']}"/>
-  <text x="35" y="28" text-anchor="middle" class="bar-text" fill="{pal['crust']}">1</text>
-  <rect x="54" y="15" width="22" height="18" rx="9" fill="{pal['surface0']}"/>
-  <text x="65" y="28" text-anchor="middle" class="bar-text" fill="{pal['subtext0']}">2</text>
-  <rect x="82" y="15" width="22" height="18" rx="9" fill="{pal['surface0']}"/>
-  <text x="93" y="28" text-anchor="middle" class="bar-text" fill="{pal['subtext0']}">3</text>
-
   <!-- Centered Terminal Title -->
   <text x="{width / 2:.1f}" y="28.5" text-anchor="middle" class="bar-text" fill="{pal['subtext1']}">{window_title}</text>
-
-  <!-- Right System Pill -->
-  <rect x="{width - 170}" y="15" width="148" height="18" rx="9" fill="{pal['surface0']}"/>
-  <circle cx="{width - 157}" cy="24" r="3.5" fill="{pal['green']}"/>
-  <text x="{width - 147}" y="28" class="bar-text" fill="{pal['subtext1']}">{status_tag}</text>
 
   <!-- Top Command Prompt -->
   <text x="28" y="72" class="cmd-text" xml:space="preserve"><tspan fill="{pal['mauve']}" font-weight="700">{prompt_user}</tspan><tspan fill="{pal['overlay1']}">@</tspan><tspan fill="{pal['blue']}" font-weight="700">{prompt_host}</tspan><tspan fill="{pal['overlay0']}">:</tspan><tspan fill="{pal['teal']}" font-weight="700">~</tspan><tspan fill="{pal['green']}" font-weight="700"> $ </tspan><tspan fill="{pal['text']}" class="boot" style="animation-delay: 0.04s">neofetch</tspan></text>
